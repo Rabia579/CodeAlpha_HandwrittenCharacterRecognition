@@ -104,6 +104,9 @@ After running Section 11's Gradio cell, Colab prints a public `https://xxxxx.gra
 ### Screenshots
 
 <img width="1240" height="627" alt="R" src="https://github.com/user-attachments/assets/dee9fc60-3513-4704-a479-c1af14c02b38" />
+<img width="1130" height="611" alt="b" src="https://github.com/user-attachments/assets/400fa5d7-0d89-44f5-93d2-0a8abd2dfa0d" />
+
+
 
 
 
