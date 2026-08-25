@@ -103,12 +103,23 @@ After running Section 11's Gradio cell, Colab prints a public `https://xxxxx.gra
 
 ### Screenshots
 
-<img width="1240" height="627" alt="R" src="https://github.com/user-attachments/assets/dee9fc60-3513-4704-a479-c1af14c02b38" />
-<img width="1130" height="611" alt="b" src="https://github.com/user-attachments/assets/400fa5d7-0d89-44f5-93d2-0a8abd2dfa0d" />
+To add screenshots, either:
+- **Drag-and-drop method (easiest):** open `README.md` on GitHub in edit mode (pencil icon), then drag an image file directly into the text box where you want it — GitHub uploads it automatically and inserts the correct markdown for you.
+- **Manual method:** create a `screenshots/` folder in the repo, upload your images there, then reference them with `![caption](screenshots/filename.png)`.
 
+Recommended screenshots (from your notebook run):
 
+![Baseline vs Augmented Validation Curves](screenshots/validation_curves.png)
+*Validation accuracy/loss comparison used to select the final model (Section 6)*
 
+![Confusion Matrix](screenshots/confusion_matrix.png)
+*EMNIST Balanced test set confusion matrix (Section 8)*
 
+![Per-Class Accuracy](screenshots/per_class_accuracy.png)
+*Per-class accuracy, weakest classes highlighted in red (Section 8)*
+
+![Gradio Demo](screenshots/gradio_demo.png)
+*Live handwriting recognition demo (Section 11)*
 
 ## 🔭 Extending to Words / Sentences
 
