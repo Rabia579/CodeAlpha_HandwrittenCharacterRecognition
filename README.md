@@ -110,10 +110,13 @@ To add screenshots, either:
 Recommended screenshots (from your notebook run):
 
 ![Baseline vs Augmented Validation Curves](screenshots/validation_curves.png)
-*Validation accuracy/loss comparison used to select the final model (Section 6)*
+<img width="1487" height="487" alt="image" src="https://github.com/user-attachments/assets/d871e680-1ef1-4cc2-9342-db441b6bc169" />
+
+*Validation accuracy/loss comparison used to select the final model *
 
 ![Confusion Matrix](screenshots/confusion_matrix.png)
-*EMNIST Balanced test set confusion matrix (Section 8)*
+
+*EMNIST Balanced test set confusion matrix *
 
 ![Per-Class Accuracy](screenshots/per_class_accuracy.png)
 *Per-class accuracy, weakest classes highlighted in red (Section 8)*
