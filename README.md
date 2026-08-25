@@ -102,26 +102,20 @@ Section 11 also includes a live Gradio drawing demo. Worth noting: Sketchpad-dra
 After running Section 11's Gradio cell, Colab prints a public `https://xxxxx.gradio.live` link (valid for 72 hours) — open it, draw a character on the sketchpad, and see live predictions. This is the fastest way to demo the model without recording your screen inside the notebook.
 
 ### Screenshots
-
-To add screenshots, either:
-- **Drag-and-drop method (easiest):** open `README.md` on GitHub in edit mode (pencil icon), then drag an image file directly into the text box where you want it — GitHub uploads it automatically and inserts the correct markdown for you.
-- **Manual method:** create a `screenshots/` folder in the repo, upload your images there, then reference them with `![caption](screenshots/filename.png)`.
-
-
+Validation accuracy/loss comparison used to select the final model 
 <img width="1487" height="487" alt="image" src="https://github.com/user-attachments/assets/d871e680-1ef1-4cc2-9342-db441b6bc169" />
 
-*Validation accuracy/loss comparison used to select the final model *
+EMNIST Balanced test set confusion matrix 
 <img width="1312" height="775" alt="confu" src="https://github.com/user-attachments/assets/6464b931-448e-4e2b-b51c-b38a91bf4246" />
 
-*EMNIST Balanced test set confusion matrix *
+Per-class accuracy, weakest classes highlighted in red 
 
 <img width="1486" height="740" alt="per" src="https://github.com/user-attachments/assets/56a6f064-c944-4dd9-a8ea-58f7710168c1" />
 
-*Per-class accuracy, weakest classes highlighted in red *
+Live handwriting recognition demo 
 
 <img width="1130" height="611" alt="b" src="https://github.com/user-attachments/assets/10397550-0e50-446b-a78c-3bec284b4530" />
 
-*Live handwriting recognition demo *
 
 ## 🔭 Extending to Words / Sentences
 
