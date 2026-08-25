@@ -1,6 +1,6 @@
 # CodeAlpha_HandwrittenCharacterRecognition
 
-**CodeAlpha Machine Learning Internship — Task 3: Handwritten Character Recognition**
+**CodeAlpha Machine Learning Internship — Task: Handwritten Character Recognition**
 
 A Convolutional Neural Network (CNN) that classifies handwritten digits and letters using the EMNIST Balanced dataset (47 classes).
 
@@ -134,5 +134,3 @@ This project handles single-character classification. Extending to full word/sen
 This project was completed as part of the [CodeAlpha](https://www.codealpha.tech) Machine Learning Internship program.
 
 ---
-
-*Task 3 of the CodeAlpha ML Internship — see internship instructions for submission details (LinkedIn post, video walkthrough, submission form).*
