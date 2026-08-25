@@ -103,7 +103,9 @@ After running Section 11's Gradio cell, Colab prints a public `https://xxxxx.gra
 
 ### Screenshots
 
-*(Add screenshots here once you've run the notebook — recommended: training curves from Section 6, the confusion matrix and per-class accuracy chart from Section 8, and the Gradio demo in action from Section 11.)*
+<img width="1240" height="627" alt="R" src="https://github.com/user-attachments/assets/dee9fc60-3513-4704-a479-c1af14c02b38" />
+
+
 
 ## 🔭 Extending to Words / Sentences
 
